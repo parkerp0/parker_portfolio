@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Connect 4 Engine | Engineering Portfolio</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="connect-4-replay.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +36,19 @@
   </header>
   <main id="main">
     <h1>Connect 4 Engine</h1>
-    <p>The Connect 4 Engine project write-up will be added here.</p>
+    <p>A C++ terminal game that searches six moves ahead and scores positions using open pairs and triples.</p>
+    <section class="connect-four" aria-labelledby="replay-heading">
+      <h2 id="replay-heading">Replay a terminal run</h2>
+      <p>Step through the board states captured from the game. The terminal reported “Player 2 wins!” at the end of this run.</p>
+      <div id="replay-board" class="replay-board" role="img"></div>
+      <div class="replay-controls">
+        <button type="button" id="replay-previous">Previous</button>
+        <input type="range" id="replay-move" min="0" value="0" aria-label="Replay move">
+        <button type="button" id="replay-next">Next</button>
+      </div>
+      <p id="replay-status" role="status"></p>
+      <noscript>Enable JavaScript to step through the replay.</noscript>
+    </section>
 
   </main>
 </body>
