@@ -1,0 +1,42 @@
+.connect-four { max-width: 34rem; }
+
+.replay-board {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: .45rem;
+  max-width: 22rem;
+  padding: .75rem;
+  border-radius: .5rem;
+  background: #182a30;
+}
+
+.replay-board span {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #3c5259;
+}
+
+.replay-board [data-piece="1"] { background: #f17c70; }
+.replay-board [data-piece="2"] { background: #79c4ff; }
+.replay-board .latest { outline: 2px solid #fff; outline-offset: 2px; }
+
+.replay-controls {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  max-width: 23.5rem;
+  margin-top: .75rem;
+}
+
+.replay-controls button {
+  padding: .4rem .65rem;
+  font: inherit;
+  color: var(--accent);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: .35rem;
+}
+
+.replay-controls button:disabled { opacity: .55; }
+.replay-controls input { flex: 1; min-width: 0; accent-color: var(--accent); }
+#replay-status { margin-top: .5rem; }
