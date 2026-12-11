@@ -61,6 +61,15 @@ section { margin-top: 4rem; border-top: 1px solid var(--border); }
 .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; padding: 0; list-style: none; }
 .projects a { display: block; padding: 1rem; background: #fff; border: 1px solid var(--border); border-radius: .35rem; }
 
+.project-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 @media (max-width: 50rem) {
   .dropdown { position: static; }
 }
