@@ -31,6 +31,7 @@
     <h1>SLAM roomba</h1>
     <p>The SLAM roomba was designed to autonomously find the largest diameter pipe in a 8 by 16 foot test field without falling into any of the holes or colliding with any of the objects on the test field. In order to accomplish this task the roomba was programmed to sweep back and forth using a stable pattern. When it detected an obstacle with a combination of an IR and Sonar sweep it would logs the position of the object into a large object graph and would then route around the object without leaving the test field.</p>
     <p>I was responsible for implementing the path finding algorithm. I gained a bit of experience using the IMU to account for the error shown from the wheel encoders as the device went on. I also designed a calibration program that could be run on the roomba before the actual program in order to set offsets for each individual sensor. This combined with the IMU allowed for the roomba’s position to remain known and for the pathfinding algorithm to find known good paths between nodes. This program was implemented entirely in C.</p>
+    <p><a href="https://github.com/parkerp0/godzillaHunter">View the SLAM Roomba source on GitHub</a></p>
   </main>
 </body>
 </html>
