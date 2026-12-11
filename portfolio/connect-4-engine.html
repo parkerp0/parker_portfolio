@@ -37,7 +37,8 @@
   </header>
   <main id="main">
     <h1>Connect 4 Engine</h1>
-    <p>A C++ terminal game that searches six moves ahead and scores positions using open pairs and triples.</p>
+    <p>The Connect 4 engine was a solo project to test some basic engine techniques with which to create a connect four engine that would play against you. The project is entirely in C++ and is run through the command line. I learned about AB pruning tree algorithms as well as the minimax algorithm.</p>
+    <p>These algorithms work by recursively playing hypothetical moves to create a tree of possible board states in the future. The engine searches six moves ahead. From this position the algorithm uses some heuristics to evaluate the position. In this case it is the number of unblocked 2 and 3 tokens sequences. Once all of the board states at the deepest level have been scored the number of outcomes is averaged backwards in order to form a score for all of the possible outcomes of each possible moves and it then selects the best scoring option.</p>
     <p><a href="https://github.com/parkerp0/connect4">View the Connect 4 source on GitHub</a></p>
     <section class="connect-four" aria-labelledby="replay-heading">
       <h2 id="replay-heading">Replay a terminal run</h2>
